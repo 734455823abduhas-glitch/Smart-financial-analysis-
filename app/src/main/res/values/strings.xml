@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">BM Financial Intelligence</string>
+    <string name="app_subtitle">منصة الذكاء المالي والتقارير الإدارية</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_statements">القوائم</string>
+    <string name="nav_trial_balance">الميزان</string>
+    <string name="nav_ratios">النسب</string>
+    <string name="nav_debts">الديون</string>
+    <string name="nav_budgets">الموازنات</string>
+    <string name="nav_reports">التقارير</string>
+
+    <!-- Section Sub-Tabs -->
+    <string name="tab_dashboard">لوحة المؤشرات</string>
+    <string name="tab_income">قائمة الدخل</string>
+    <string name="tab_balance">المركز المالي</string>
+    <string name="tab_cashflow">التدفقات النقدية</string>
+    <string name="tab_tb_summary">ميزان المراجعة</string>
+    <string name="tab_mapping">ربط الحسابات</string>
+    <string name="tab_quality">جودة البيانات</string>
+    <string name="tab_import">استيراد Excel</string>
+    <string name="tab_ratios">النسب المالية</string>
+    <string name="tab_working_capital">رأس المال العامل</string>
+    <string name="tab_ar">أعمار المدينين</string>
+    <string name="tab_ap">أعمار الدائنين</string>
+    <string name="tab_risk">سجل المخاطر</string>
+    <string name="tab_vs_budget">مقابل الموازنة</string>
+    <string name="tab_vs_py">مقابل العام السابق</string>
+    <string name="tab_industry">مؤشرات القطاع</string>
+    <string name="tab_operational">التحليل التشغيلي</string>
+    <string name="tab_exec_summary">الملخص التنفيذي</string>
+    <string name="tab_report_studio">استوديو التقارير</string>
+    <string name="tab_commentary">التعليق الإداري</string>
+    <string name="tab_settings">الإعدادات</string>
+
+    <!-- Actions -->
+    <string name="action_import_excel">استيراد ملف Excel</string>
+    <string name="action_export_excel">تصدير Excel</string>
+    <string name="action_print">طباعة / PDF</string>
+    <string name="action_save_snapshot">حفظ لقطة مشفرة</string>
+    <string name="action_restore_snapshot">استرجاع اللقطة</string>
+    <string name="action_delete_snapshot">حذف اللقطة</string>
+    <string name="action_more_tools">خيارات البيانات والتصدير</string>
+    <string name="action_security_status">حالة الأمان والمكتبات</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_save_to_device">حفظ على الجهاز</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_reload">تحديث المحرك</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_company_switcher">تبديل الشركة</string>
+    <string name="cd_period_switcher">تبديل الفترة</string>
+    <string name="cd_security_info">معلومات الأمان وسلامة الملف</string>
+    <string name="cd_tools_menu">أدوات الاستيراد والتصدير والنسخ المشفر</string>
+    <string name="cd_print">طباعة أو حفظ PDF</string>
+    <string name="cd_loading">جارٍ تحميل المحرك المالي</string>
+
+    <!-- Status & Errors -->
+    <string name="engine_loading">جارٍ التحقق من سلامة المحرك المالي وتحميل البيانات…</string>
+    <string name="integrity_verified">تم التحقق من بصمة SHA-256</string>
+    <string name="integrity_failed_title">تعذر التحقق من سلامة المحرك المالي</string>
+    <string name="integrity_failed_body">تختلف بصمة ملف index.html عن البصمة المعتمدة في index.html.sha256، لذلك تم إيقاف تشغيل المحرك لحماية دقة الحسابات.</string>
+    <string name="msg_blocked_external_url">تم حظر رابط خارجي خارج نطاق التطبيق المعتمد: %1$s</string>
+    <string name="msg_file_saved">تم حفظ الملف بنجاح</string>
+    <string name="msg_file_save_failed">تعذر حفظ الملف: OutputStream غير متاح أو حدث خطأ في الكتابة</string>
+    <string name="msg_file_imported">تم استيراد الملف بنجاح: %1$s</string>
+    <string name="msg_file_import_failed">تعذر استيراد الملف: %1$s</string>
+    <string name="msg_unsupported_excel">نوع الملف غير مدعوم. يُسمح فقط بملفات XLSX وXLS وXLSM.</string>
+    <string name="msg_print_started">تم إرسال التقرير إلى مدير الطباعة بنجاح</string>
+    <string name="msg_print_failed">تعذر بدء الطباعة: %1$s</string>
+    <string name="msg_snapshot_saved">تم حفظ اللقطة المالية المشفرة (AES-GCM)</string>
+    <string name="msg_snapshot_restored">تم استرجاع اللقطة المالية المشفرة بنجاح</string>
+    <string name="msg_snapshot_deleted">تم حذف اللقطة المشفرة</string>
+    <string name="msg_snapshot_missing">لا توجد لقطة محفوظة حالياً</string>
+    <string name="msg_snapshot_failed">فشل التخزين المشفر: %1$s</string>
+    <string name="msg_export_ready">الملف جاهز للحفظ أو المشاركة: %1$s</string>
+    <string name="msg_export_failed">تعذر تجهيز ملف التصدير: %1$s</string>
+
+    <!-- Security / CDN Info Sheet -->
+    <string name="security_sheet_title">الأمان، البصمة، والمكتبات</string>
+    <string name="security_sha_label">بصمة index.html (SHA-256)</string>
+    <string name="security_origin_label">النطاق المعزول للمحرك</string>
+    <string name="security_storage_label">التخزين المحلي المشفر</string>
+    <string name="security_storage_value">Android Keystore + AES-256-GCM (حد 2,000,000 حرف)</string>
+    <string name="security_cdn_title">المكتبات المعتمدة على CDN مقابل المحلية</string>
+    <string name="security_cdn_note">للحفاظ على تطابق بصمة index.html دون تعديل، ما زالت مكتبات Chart.js وSheetJS (xlsx) وjsPDF وhtml2canvas وخطوط Google Fonts تُحمَّل عبر CDN عند توفر الإنترنت، بينما الواجهة والخطوط العربية الأصلية والمحرك المالي وتخزين Keystore تعمل محلياً بالكامل.</string>
+    <string name="security_local_list">محلي بالكامل:\n• محرك الحسابات المالية (assets/www/index.html)\n• جسر التكامل المقيد (bm_android_bridge.js)\n• خطوط الواجهة العربية (IBM Plex Sans Arabic)\n• التخزين المشفر (SecureSnapshotStore / Keystore AES-GCM)\n• الطباعة (PrintManager) ومنتقي الملفات وFileProvider</string>
+    <string name="security_cdn_list">عبر CDN (من داخل index.html الأصلي):\n• Chart.js 4.4.1 (الرسوم البيانية)\n• SheetJS xlsx 0.18.5 (قراءة وتصدير Excel)\n• jsPDF 2.5.1 (إنشاء PDF داخل الصفحة)\n• html2canvas 1.4.1 (تصوير الجداول للـ PDF)\n• Google Fonts (خطوط العرض داخل WebView)</string>
+    <string name="tools_sheet_title">أدوات البيانات والتقارير</string>
+    <string name="snapshot_meta_format">آخر لقطة محفوظة: %1$s (%2$s حرف)</string>
+    <string name="snapshot_none">لا توجد لقطة محفوظة بعد</string>
+    <string name="snapshot_encryption_desc">تُحفظ البيانات محلياً بتشفير AES-256-GCM عبر Android Keystore مع حد أقصى 2,000,000 حرف ورفض صريح لأي تجاوز أو فشل.</string>
+    <string name="period_label">الفترة</string>
+    <string name="company_label">الشركة</string>
+    <string name="currency_label">العملة</string>
+    <string name="compare_label">المقارنة</string>
+    <string name="demo_badge">بيانات تجريبية</string>
+    <string name="loaded_badge">بيانات محمّلة</string>
+    <string name="offline_hint">الواجهة والمحرك المالي محليان. يلزم اتصال الإنترنت فقط لمكتبات CDN الخاصة بالرسوم وتصدير Excel/PDF داخل الصفحة.</string>
+    <string name="export_dialog_title">تم إنشاء ملف التصدير</string>
+</resources>

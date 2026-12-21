@@ -1,0 +1,6 @@
+{
+  "name": "BM Financial Intelligence",
+  "description": "منصة BM للذكاء المالي وتحليل القوائم المالية وميزان المراجعة والنسب والديون والموازنات والتقارير بواجهة عربية RTL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
